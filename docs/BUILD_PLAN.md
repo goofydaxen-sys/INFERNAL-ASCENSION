@@ -2,16 +2,16 @@
 
 Target duration: about 150 seconds (XL). All percentages and sections below are design targets, not measured timings.
 
-| Approx. range | Mode focus | Visual chapter |
-|---|---|---|
-| 0–12% | Cube | Awakening |
-| 12–25% | Ship | Lava ascent |
-| 25–38% | Wave | Infernal tunnels |
-| 38–50% | Dual | Volcanic collapse |
-| 50–63% | Robot / Spider | Burning fortress |
-| 63–76% | Wave | Hellfire |
-| 76–90% | Ship / Cube | Final eruption |
-| 90–100% | Mixed modes | Ascension |
+| Approx. range | Mode focus | Visual chapter | Status |
+|---|---|---|---|
+| 0–12% | Cube | Awakening | Layout draft added; import/playtest pending |
+| 12–25% | Ship | Lava ascent | Planned |
+| 25–38% | Wave | Infernal tunnels | Planned |
+| 38–50% | Dual | Volcanic collapse | Planned |
+| 50–63% | Robot / Spider | Burning fortress | Planned |
+| 63–76% | Wave | Hellfire | Planned |
+| 76–90% | Ship / Cube | Final eruption | Planned |
+| 90–100% | Mixed modes | Ascension | Planned |
 
 ## Milestones
 
@@ -42,4 +42,3 @@ These are project conventions for future objects; they are not yet populated in 
 - Channel 3: hot yellow
 - Channel 4: charcoal / near-black
 - Channel 5: white accent flashes
-
