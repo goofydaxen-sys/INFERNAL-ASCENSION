@@ -12,26 +12,26 @@ A Geometry Dash 2.2091 Android level project with a volcanic / fire theme.
 
 ## Current status
 
-This repository currently contains **starter level data only**. It is not yet the complete 2–3 minute level, and successful import into the game has not been verified.
-
-The starter prototype is a serialization/import-format test: a basic floor and spaced spikes. It is deliberately kept small before adding portals, mode changes, triggers, decoration, and more difficult gameplay.
+The repository contains a small serialization test and the first cube-section layout draft. Neither has yet been imported into Geometry Dash or playtested. This is not yet the complete 2–3 minute level.
 
 ## Files
 
-- `data/starter_level_inner.txt` — readable raw level-data string
-- `data/starter_level_gzip_base64.txt` — gzip-compressed, standard-Base64 version of the same string
-- `docs/BUILD_PLAN.md` — planned level sections and implementation milestones
+- `data/starter_level_inner.txt` — initial raw test string
+- `data/starter_level_gzip_base64.txt` — encoded initial test string
+- `sections/01-awakening-cube.raw.txt` — first section's readable level string
+- `sections/01-awakening-cube.levelstring.txt` — gzip + URL-safe Base64 encoding of that section
+- `sections/01-awakening-cube/NOTES.md` — section scope and validation notes
+- `docs/BUILD_PLAN.md` — planned level sections and milestones
 - `docs/FORMAT_NOTES.md` — data-format and validation notes
 
 ## Safe testing
 
-1. Back up any important existing levels before testing imports.
+1. Back up important existing levels.
 2. Test only in a new disposable level slot.
-3. Do not treat the encoded text file as a directly importable `.gmd` file. It is a payload candidate; the correct import path still needs to be confirmed for the installed game/mod setup.
-4. Confirm the game can decode and display the starter objects before expanding the project.
-5. Playtest gameplay and check collisions before adding heavy decoration.
+3. Do not treat a raw or encoded text file as a standalone `.gmd` export. The correct import workflow still needs to be confirmed for the installed game/mod setup.
+4. Confirm the game decodes and displays the starter objects before expanding.
+5. Playtest gameplay and collisions before adding heavy decoration.
 
 ## Development rule
 
-Gameplay comes first. Decoration and effects are added only after each section is playable and tested. A Top Extreme Demon label must remain a design goal until the level is independently playtested and verified.
-
+Gameplay comes first. Decoration and effects are added only after each section is playable and tested. A Top Extreme Demon label remains a design goal until the level is independently playtested and verified.
