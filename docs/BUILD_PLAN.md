@@ -5,7 +5,7 @@ Target duration: about 150 seconds (XL). All percentages and sections below are 
 | Approx. range | Mode focus | Visual chapter | Status |
 |---|---|---|---|
 | 0–12% | Cube | Awakening | Layout draft added; import/playtest pending |
-| 12–25% | Ship | Lava ascent | Planned |
+| 12–25% | Ship | Lava ascent | Gameplay brief and construction targets added; serialization pending |
 | 25–38% | Wave | Infernal tunnels | Planned |
 | 38–50% | Dual | Volcanic collapse | Planned |
 | 50–63% | Robot / Spider | Burning fortress | Planned |
